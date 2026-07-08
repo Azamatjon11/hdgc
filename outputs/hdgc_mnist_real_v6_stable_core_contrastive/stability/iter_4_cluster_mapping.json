@@ -1,0 +1,60 @@
+{
+  "iteration": 4,
+  "previous_iteration": 3,
+  "mapping": {
+    "0": 1,
+    "1": 5,
+    "2": 8,
+    "3": 9,
+    "4": 2,
+    "5": 6,
+    "6": 3,
+    "7": 0,
+    "8": 7,
+    "10": 4
+  },
+  "matched_cluster_pairs": [
+    {
+      "previous_cluster": 0,
+      "current_cluster": 1
+    },
+    {
+      "previous_cluster": 1,
+      "current_cluster": 5
+    },
+    {
+      "previous_cluster": 2,
+      "current_cluster": 8
+    },
+    {
+      "previous_cluster": 3,
+      "current_cluster": 9
+    },
+    {
+      "previous_cluster": 4,
+      "current_cluster": 2
+    },
+    {
+      "previous_cluster": 5,
+      "current_cluster": 6
+    },
+    {
+      "previous_cluster": 6,
+      "current_cluster": 3
+    },
+    {
+      "previous_cluster": 7,
+      "current_cluster": 0
+    },
+    {
+      "previous_cluster": 8,
+      "current_cluster": 7
+    },
+    {
+      "previous_cluster": 10,
+      "current_cluster": 4
+    }
+  ],
+  "matched_cluster_count": 10,
+  "total_overlap": 42923
+}

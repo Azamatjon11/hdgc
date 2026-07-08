@@ -1,0 +1,69 @@
+2026-07-02 11:26:06,795 | INFO | Starting run: hdgc_mnist_real_v1
+2026-07-02 11:26:06,795 | INFO | Using device: cpu
+2026-07-02 11:26:06,831 | INFO | Dataset: mnist | samples=60000 | debug=False
+2026-07-02 11:26:42,907 | INFO | Pretrain epoch 1/20 | recon_loss=0.046352
+2026-07-02 11:27:18,146 | INFO | Pretrain epoch 2/20 | recon_loss=0.008972
+2026-07-02 11:27:53,727 | INFO | Pretrain epoch 3/20 | recon_loss=0.006453
+2026-07-02 11:28:29,358 | INFO | Pretrain epoch 4/20 | recon_loss=0.005578
+2026-07-02 11:29:05,004 | INFO | Pretrain epoch 5/20 | recon_loss=0.005053
+2026-07-02 11:29:40,704 | INFO | Pretrain epoch 6/20 | recon_loss=0.004748
+2026-07-02 11:30:16,466 | INFO | Pretrain epoch 7/20 | recon_loss=0.004534
+2026-07-02 11:30:52,175 | INFO | Pretrain epoch 8/20 | recon_loss=0.004345
+2026-07-02 11:31:27,839 | INFO | Pretrain epoch 9/20 | recon_loss=0.004247
+2026-07-02 11:32:03,827 | INFO | Pretrain epoch 10/20 | recon_loss=0.004147
+2026-07-02 11:32:40,409 | INFO | Pretrain epoch 11/20 | recon_loss=0.004040
+2026-07-02 11:33:26,165 | INFO | Pretrain epoch 12/20 | recon_loss=0.003976
+2026-07-02 11:34:02,921 | INFO | Pretrain epoch 13/20 | recon_loss=0.003919
+2026-07-02 11:34:38,259 | INFO | Pretrain epoch 14/20 | recon_loss=0.003902
+2026-07-02 11:35:14,163 | INFO | Pretrain epoch 15/20 | recon_loss=0.003809
+2026-07-02 11:35:49,435 | INFO | Pretrain epoch 16/20 | recon_loss=0.003755
+2026-07-02 11:36:24,779 | INFO | Pretrain epoch 17/20 | recon_loss=0.003748
+2026-07-02 11:37:00,134 | INFO | Pretrain epoch 18/20 | recon_loss=0.003714
+2026-07-02 11:37:35,450 | INFO | Pretrain epoch 19/20 | recon_loss=0.003688
+2026-07-02 11:38:10,843 | INFO | Pretrain epoch 20/20 | recon_loss=0.003651
+2026-07-02 11:38:10,849 | INFO | Saved pretrained autoencoder checkpoint.
+2026-07-02 11:40:12,924 | INFO | HDGC iteration 0 | discovered_k=14 noise_ratio=0.607 selected=0.387 cluster_sizes={0: 30, 1: 2141, 2: 5009, 3: 1647, 4: 4679, 5: 596, 6: 38, 7: 655, 8: 49, 9: 33, 10: 422, 11: 1417, 12: 748, 13: 6126}
+2026-07-02 11:40:37,378 | INFO | Finished baseline: Raw pixels + KMeans
+2026-07-02 11:40:38,520 | INFO | Finished baseline: AE embeddings + KMeans
+2026-07-02 11:40:38,948 | INFO | Finished baseline: AE embeddings + HDBSCAN
+2026-07-02 11:40:38,948 | INFO | Starting HDGC outer iteration 1/5
+2026-07-02 11:41:15,325 | INFO | HDGC iter 1 epoch 1/5 | total=0.211857 rec=0.014237 cls=0.197620 contrastive=0.000000 selected=23234
+2026-07-02 11:41:51,070 | INFO | HDGC iter 1 epoch 2/5 | total=0.012793 rec=0.008281 cls=0.004513 contrastive=0.000000 selected=23234
+2026-07-02 11:42:26,695 | INFO | HDGC iter 1 epoch 3/5 | total=0.007704 rec=0.006625 cls=0.001079 contrastive=0.000000 selected=23234
+2026-07-02 11:43:02,481 | INFO | HDGC iter 1 epoch 4/5 | total=0.006770 rec=0.005880 cls=0.000890 contrastive=0.000000 selected=23234
+2026-07-02 11:43:38,171 | INFO | HDGC iter 1 epoch 5/5 | total=0.006867 rec=0.005725 cls=0.001142 contrastive=0.000000 selected=23234
+2026-07-02 11:43:38,175 | INFO | Saved iteration 1 checkpoint.
+2026-07-02 11:44:45,937 | INFO | HDGC iteration 1 | discovered_k=13 noise_ratio=0.302 selected=0.575 cluster_sizes={0: 5802, 1: 5598, 2: 4819, 3: 4110, 4: 326, 5: 962, 6: 2970, 7: 74, 8: 6491, 9: 67, 10: 2817, 11: 3934, 12: 3909}
+2026-07-02 11:44:46,349 | INFO | Starting HDGC outer iteration 2/5
+2026-07-02 11:45:22,144 | INFO | HDGC iter 2 epoch 1/5 | total=0.082343 rec=0.008923 cls=0.073420 contrastive=0.000000 selected=34500
+2026-07-02 11:45:59,815 | INFO | HDGC iter 2 epoch 2/5 | total=0.007606 rec=0.006367 cls=0.001239 contrastive=0.000000 selected=34500
+2026-07-02 11:46:35,665 | INFO | HDGC iter 2 epoch 3/5 | total=0.007074 rec=0.005860 cls=0.001214 contrastive=0.000000 selected=34500
+2026-07-02 11:47:11,488 | INFO | HDGC iter 2 epoch 4/5 | total=0.008816 rec=0.006430 cls=0.002386 contrastive=0.000000 selected=34500
+2026-07-02 11:47:48,411 | INFO | HDGC iter 2 epoch 5/5 | total=0.006557 rec=0.005675 cls=0.000882 contrastive=0.000000 selected=34500
+2026-07-02 11:47:48,415 | INFO | Saved iteration 2 checkpoint.
+2026-07-02 11:48:50,841 | INFO | HDGC iteration 2 | discovered_k=12 noise_ratio=0.265 selected=0.558 cluster_sizes={0: 2854, 1: 5649, 2: 5444, 3: 89, 4: 3380, 5: 4569, 6: 3943, 7: 6485, 8: 3804, 9: 97, 10: 3771, 11: 3999}
+2026-07-02 11:48:51,238 | INFO | Starting HDGC outer iteration 3/5
+2026-07-02 11:49:26,974 | INFO | HDGC iter 3 epoch 1/5 | total=0.102285 rec=0.007687 cls=0.094598 contrastive=0.000000 selected=33506
+2026-07-02 11:50:02,656 | INFO | HDGC iter 3 epoch 2/5 | total=0.006653 rec=0.005884 cls=0.000769 contrastive=0.000000 selected=33506
+2026-07-02 11:50:38,247 | INFO | HDGC iter 3 epoch 3/5 | total=0.005770 rec=0.005404 cls=0.000366 contrastive=0.000000 selected=33506
+2026-07-02 11:51:14,493 | INFO | HDGC iter 3 epoch 4/5 | total=0.005343 rec=0.005098 cls=0.000245 contrastive=0.000000 selected=33506
+2026-07-02 11:51:50,878 | INFO | HDGC iter 3 epoch 5/5 | total=0.005043 rec=0.004863 cls=0.000180 contrastive=0.000000 selected=33506
+2026-07-02 11:51:50,881 | INFO | Saved iteration 3 checkpoint.
+2026-07-02 11:52:50,966 | INFO | HDGC iteration 3 | discovered_k=12 noise_ratio=0.253 selected=0.549 cluster_sizes={0: 5561, 1: 5538, 2: 4097, 3: 4068, 4: 113, 5: 4450, 6: 3748, 7: 2645, 8: 73, 9: 6311, 10: 4229, 11: 3978}
+2026-07-02 11:52:51,374 | INFO | Starting HDGC outer iteration 4/5
+2026-07-02 11:53:27,369 | INFO | HDGC iter 4 epoch 1/5 | total=0.071234 rec=0.006420 cls=0.064814 contrastive=0.000000 selected=32915
+2026-07-02 11:54:03,196 | INFO | HDGC iter 4 epoch 2/5 | total=0.005922 rec=0.005311 cls=0.000612 contrastive=0.000000 selected=32915
+2026-07-02 11:54:39,133 | INFO | HDGC iter 4 epoch 3/5 | total=0.005287 rec=0.004977 cls=0.000310 contrastive=0.000000 selected=32915
+2026-07-02 11:55:15,282 | INFO | HDGC iter 4 epoch 4/5 | total=0.005049 rec=0.004832 cls=0.000217 contrastive=0.000000 selected=32915
+2026-07-02 11:55:51,076 | INFO | HDGC iter 4 epoch 5/5 | total=0.004816 rec=0.004652 cls=0.000164 contrastive=0.000000 selected=32915
+2026-07-02 11:55:51,080 | INFO | Saved iteration 4 checkpoint.
+2026-07-02 11:56:50,555 | INFO | HDGC iteration 4 | discovered_k=13 noise_ratio=0.252 selected=0.546 cluster_sizes={0: 5708, 1: 3447, 2: 5338, 3: 105, 4: 2877, 5: 4390, 6: 4322, 7: 6495, 8: 98, 9: 34, 10: 4135, 11: 4384, 12: 3558}
+2026-07-02 11:56:50,963 | INFO | Starting HDGC outer iteration 5/5
+2026-07-02 11:57:26,768 | INFO | HDGC iter 5 epoch 1/5 | total=0.128742 rec=0.007776 cls=0.120966 contrastive=0.000000 selected=32745
+2026-07-02 11:58:02,354 | INFO | HDGC iter 5 epoch 2/5 | total=0.006484 rec=0.005560 cls=0.000924 contrastive=0.000000 selected=32745
+2026-07-02 11:58:37,692 | INFO | HDGC iter 5 epoch 3/5 | total=0.005567 rec=0.005137 cls=0.000430 contrastive=0.000000 selected=32745
+2026-07-02 11:59:13,959 | INFO | HDGC iter 5 epoch 4/5 | total=0.005165 rec=0.004874 cls=0.000292 contrastive=0.000000 selected=32745
+2026-07-02 11:59:50,153 | INFO | HDGC iter 5 epoch 5/5 | total=0.004925 rec=0.004724 cls=0.000202 contrastive=0.000000 selected=32745
+2026-07-02 11:59:50,157 | INFO | Saved iteration 5 checkpoint.
+2026-07-02 12:00:50,373 | INFO | HDGC iteration 5 | discovered_k=13 noise_ratio=0.247 selected=0.526 cluster_sizes={0: 4606, 1: 5536, 2: 5033, 3: 4109, 4: 6430, 5: 3918, 6: 109, 7: 4470, 8: 141, 9: 97, 10: 2902, 11: 3710, 12: 4109}
+2026-07-02 12:00:51,042 | INFO | Run complete. Outputs saved under: outputs/hdgc_mnist_real_v1

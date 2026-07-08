@@ -1,0 +1,50 @@
+{
+  "iteration": 1,
+  "activation_mode": "adaptive",
+  "contrastive_enabled": false,
+  "contrastive_has_activated": false,
+  "decision_type": "first_activation",
+  "current_discovered_k": 10,
+  "previous_discovered_k": null,
+  "current_noise_ratio": 0.5653666666666667,
+  "previous_noise_ratio": null,
+  "noise_increase": null,
+  "selected_fraction": 0.4322,
+  "stable_core_samples": 0,
+  "stable_core_fraction": 0.0,
+  "label_flip_rate": null,
+  "passed_conditions": [
+    "noise_trend_unavailable",
+    "k_not_increased_unavailable_or_not_required"
+  ],
+  "failed_conditions": [
+    "warmup_not_complete",
+    "stability_missing",
+    "stable_core_samples_low",
+    "stable_core_fraction_low",
+    "label_flip_rate_high",
+    "noise_ratio_high",
+    "selected_fraction_low",
+    "stable_core_pseudo_clusters_lt_2"
+  ],
+  "skip_reason": "warmup_not_complete, stability_missing, stable_core_samples_low, stable_core_fraction_low, label_flip_rate_high, noise_ratio_high, selected_fraction_low, stable_core_pseudo_clusters_lt_2",
+  "thresholds_used": {
+    "contrastive_activation_mode": "adaptive",
+    "contrastive_start_iteration": 1,
+    "contrastive_confidence_threshold": 0.75,
+    "min_contrastive_samples": 512,
+    "adaptive_min_warmup_iterations": 2,
+    "adaptive_min_stable_core_fraction": 0.2,
+    "adaptive_max_label_flip_rate": 0.01,
+    "adaptive_max_noise_ratio": 0.35,
+    "adaptive_max_noise_increase": 0.01,
+    "adaptive_min_selected_fraction": 0.5,
+    "adaptive_require_k_not_increased_before_activation": true,
+    "adaptive_latch_once_enabled": true,
+    "adaptive_stop_on_safety_failure": true,
+    "adaptive_safety_min_stable_core_fraction": 0.15,
+    "adaptive_safety_max_label_flip_rate": 0.05,
+    "adaptive_safety_max_noise_ratio": 0.45,
+    "adaptive_safety_max_k_jump": 1
+  }
+}

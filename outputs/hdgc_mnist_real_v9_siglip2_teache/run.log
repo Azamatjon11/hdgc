@@ -1,0 +1,93 @@
+2026-07-06 17:13:55,548 | INFO | Starting run: hdgc_mnist_real_v9_siglip2_teache
+2026-07-06 17:13:55,550 | INFO | Using device: cpu
+2026-07-06 17:13:55,572 | INFO | Dataset: mnist | samples=60000 | debug=False
+2026-07-06 17:13:55,572 | INFO | SigLIP teacher enabled | model_id=google/siglip2-base-patch16-224 | cache_dir=./data/teacher_cache
+2026-07-06 17:14:03,457 | INFO | SigLIP raw image feature output type: BaseModelOutputWithPooling
+2026-07-06 17:14:03,457 | INFO | SigLIP extracted image features: source=pooler_output shape=(64, 768) dtype=torch.float32
+2026-07-06 17:44:46,667 | INFO | SigLIP teacher ready | model_id=google/siglip2-base-patch16-224 teacher_device=mps cache_path=data/teacher_cache/mnist_train_n60000_google_siglip2-base-patch16-224_224_float32/features.pt cache_used=False feature_shape=(60000, 768)
+2026-07-06 17:45:22,606 | INFO | Pretrain epoch 1/20 | total=0.049490 recon_loss=0.042109 siglip_loss=0.073809
+2026-07-06 17:45:57,432 | INFO | Pretrain epoch 2/20 | total=0.012335 recon_loss=0.009215 siglip_loss=0.031194
+2026-07-06 17:46:32,847 | INFO | Pretrain epoch 3/20 | total=0.009372 recon_loss=0.006728 siglip_loss=0.026433
+2026-07-06 17:47:08,189 | INFO | Pretrain epoch 4/20 | total=0.008161 recon_loss=0.005728 siglip_loss=0.024326
+2026-07-06 17:47:49,679 | INFO | Pretrain epoch 5/20 | total=0.007504 recon_loss=0.005199 siglip_loss=0.023056
+2026-07-06 17:48:33,733 | INFO | Pretrain epoch 6/20 | total=0.007070 recon_loss=0.004848 siglip_loss=0.022219
+2026-07-06 17:49:12,341 | INFO | Pretrain epoch 7/20 | total=0.006785 recon_loss=0.004630 siglip_loss=0.021544
+2026-07-06 17:49:55,516 | INFO | Pretrain epoch 8/20 | total=0.006563 recon_loss=0.004447 siglip_loss=0.021161
+2026-07-06 17:50:36,154 | INFO | Pretrain epoch 9/20 | total=0.006375 recon_loss=0.004292 siglip_loss=0.020830
+2026-07-06 17:51:12,797 | INFO | Pretrain epoch 10/20 | total=0.006252 recon_loss=0.004190 siglip_loss=0.020621
+2026-07-06 17:51:49,961 | INFO | Pretrain epoch 11/20 | total=0.006128 recon_loss=0.004087 siglip_loss=0.020405
+2026-07-06 17:52:26,931 | INFO | Pretrain epoch 12/20 | total=0.006056 recon_loss=0.004033 siglip_loss=0.020235
+2026-07-06 17:53:03,837 | INFO | Pretrain epoch 13/20 | total=0.006017 recon_loss=0.004002 siglip_loss=0.020147
+2026-07-06 17:53:40,618 | INFO | Pretrain epoch 14/20 | total=0.005947 recon_loss=0.003942 siglip_loss=0.020048
+2026-07-06 17:54:17,281 | INFO | Pretrain epoch 15/20 | total=0.005883 recon_loss=0.003890 siglip_loss=0.019936
+2026-07-06 17:54:53,677 | INFO | Pretrain epoch 16/20 | total=0.005845 recon_loss=0.003858 siglip_loss=0.019868
+2026-07-06 17:55:30,266 | INFO | Pretrain epoch 17/20 | total=0.005792 recon_loss=0.003813 siglip_loss=0.019791
+2026-07-06 17:56:06,692 | INFO | Pretrain epoch 18/20 | total=0.005736 recon_loss=0.003765 siglip_loss=0.019708
+2026-07-06 17:56:43,440 | INFO | Pretrain epoch 19/20 | total=0.005754 recon_loss=0.003780 siglip_loss=0.019739
+2026-07-06 17:57:20,616 | INFO | Pretrain epoch 20/20 | total=0.005675 recon_loss=0.003712 siglip_loss=0.019630
+2026-07-06 17:57:20,622 | INFO | Saved pretrained autoencoder checkpoint.
+2026-07-06 17:59:20,888 | INFO | HDGC iteration 0 | discovered_k=9 noise_ratio=0.428 selected=0.566 cluster_sizes={0: 5359, 1: 2631, 2: 5134, 3: 5066, 4: 2246, 5: 1657, 6: 2566, 7: 3274, 8: 6397}
+2026-07-06 17:59:45,495 | INFO | Finished baseline: Raw pixels + KMeans
+2026-07-06 17:59:46,641 | INFO | Finished baseline: AE embeddings + KMeans
+2026-07-06 17:59:47,061 | INFO | Finished baseline: AE embeddings + HDBSCAN
+2026-07-06 17:59:47,061 | INFO | Starting HDGC outer iteration 1/5
+2026-07-06 17:59:47,062 | INFO | Adaptive contrastive decision iter 1: enabled=False | type=first_activation | activation_mode=adaptive has_activated=False | K=9 prev_K=None | noise=0.428 prev_noise=nan noise_increase=nan | selected_fraction=0.566 | stable_core_samples=0 stable_core_fraction=0.000 | flip_rate=nan | passed=['selected_fraction', 'noise_trend_unavailable', 'k_not_increased_unavailable_or_not_required'] | failed=['warmup_not_complete', 'stability_missing', 'stable_core_samples_low', 'stable_core_fraction_low', 'label_flip_rate_high', 'noise_ratio_high', 'stable_core_pseudo_clusters_lt_2'] | skip=warmup_not_complete, stability_missing, stable_core_samples_low, stable_core_fraction_low, label_flip_rate_high, noise_ratio_high, stable_core_pseudo_clusters_lt_2
+2026-07-06 17:59:47,063 | INFO | HDGC iter 1 pre-train | discovered_k=9 noise_ratio=0.428 selected_pseudo_samples=33968 stable_core_samples=0 stable_core_fraction=0.000 label_flip_rate=nan contrastive_enabled=False
+2026-07-06 17:59:47,063 | INFO | Contrastive decision iter 1 | activation_mode=adaptive enabled=False has_activated=False type=first_activation | K=9 prev_K=None | noise=0.428 prev_noise=nan noise_increase=nan | selected_fraction=0.566 stable_core_samples=0 stable_core_fraction=0.000 flip_rate=nan | failed=['warmup_not_complete', 'stability_missing', 'stable_core_samples_low', 'stable_core_fraction_low', 'label_flip_rate_high', 'noise_ratio_high', 'stable_core_pseudo_clusters_lt_2'] | skip=warmup_not_complete, stability_missing, stable_core_samples_low, stable_core_fraction_low, label_flip_rate_high, noise_ratio_high, stable_core_pseudo_clusters_lt_2
+2026-07-06 17:59:47,063 | WARNING | Stable-core contrastive skipped: warmup_not_complete, stability_missing, stable_core_samples_low, stable_core_fraction_low, label_flip_rate_high, noise_ratio_high, stable_core_pseudo_clusters_lt_2
+2026-07-06 18:00:23,636 | INFO | HDGC iter 1 epoch 1/4 | total=0.135264 rec=0.011693 siglip=0.023712 cls=0.121200 contrastive=0.000000 selected=33968
+2026-07-06 18:01:00,186 | INFO | HDGC iter 1 epoch 2/4 | total=0.012039 rec=0.007217 siglip=0.020555 cls=0.002767 contrastive=0.000000 selected=33968
+2026-07-06 18:01:36,746 | INFO | HDGC iter 1 epoch 3/4 | total=0.008331 rec=0.005837 siglip=0.019649 cls=0.000529 contrastive=0.000000 selected=33968
+2026-07-06 18:02:13,831 | INFO | HDGC iter 1 epoch 4/4 | total=0.007342 rec=0.005155 siglip=0.019220 cls=0.000265 contrastive=0.000000 selected=33968
+2026-07-06 18:02:13,837 | INFO | Saved iteration 1 checkpoint.
+2026-07-06 18:03:21,437 | INFO | HDGC iteration 1 | discovered_k=10 noise_ratio=0.283 selected=0.650 cluster_sizes={0: 5855, 1: 4931, 2: 5159, 3: 6458, 4: 3936, 5: 4348, 6: 2765, 7: 5351, 8: 1636, 9: 2574}
+2026-07-06 18:03:21,448 | INFO | HDBSCAN stability iter 1 vs 0 | stable=30995 stable_core=18982 stable_core_fraction=0.316 comparable=32315 flip_rate=0.041 matched_clusters=9
+2026-07-06 18:03:21,857 | INFO | Starting HDGC outer iteration 2/5
+2026-07-06 18:03:21,857 | INFO | Adaptive contrastive decision iter 2: enabled=False | type=first_activation | activation_mode=adaptive has_activated=False | K=10 prev_K=9 | noise=0.283 prev_noise=0.428 noise_increase=-0.145 | selected_fraction=0.650 | stable_core_samples=18982 stable_core_fraction=0.316 | flip_rate=0.041 | passed=['stability_available', 'stable_core_samples', 'stable_core_fraction', 'noise_ratio', 'selected_fraction', 'noise_trend', 'stable_core_pseudo_clusters'] | failed=['warmup_not_complete', 'label_flip_rate_high', 'k_increased_before_activation'] | skip=warmup_not_complete, label_flip_rate_high, k_increased_before_activation
+2026-07-06 18:03:21,859 | INFO | HDGC iter 2 pre-train | discovered_k=10 noise_ratio=0.283 selected_pseudo_samples=38973 stable_core_samples=18982 stable_core_fraction=0.316 label_flip_rate=0.041 contrastive_enabled=False
+2026-07-06 18:03:21,859 | INFO | Contrastive decision iter 2 | activation_mode=adaptive enabled=False has_activated=False type=first_activation | K=10 prev_K=9 | noise=0.283 prev_noise=0.428 noise_increase=-0.145 | selected_fraction=0.650 stable_core_samples=18982 stable_core_fraction=0.316 flip_rate=0.041 | failed=['warmup_not_complete', 'label_flip_rate_high', 'k_increased_before_activation'] | skip=warmup_not_complete, label_flip_rate_high, k_increased_before_activation
+2026-07-06 18:03:21,859 | WARNING | Stable-core contrastive skipped: warmup_not_complete, label_flip_rate_high, k_increased_before_activation
+2026-07-06 18:03:58,880 | INFO | HDGC iter 2 epoch 1/4 | total=0.078721 rec=0.009018 siglip=0.020588 cls=0.067644 contrastive=0.000000 selected=38973
+2026-07-06 18:04:38,852 | INFO | HDGC iter 2 epoch 2/4 | total=0.008776 rec=0.005943 siglip=0.019193 cls=0.000913 contrastive=0.000000 selected=38973
+2026-07-06 18:05:17,750 | INFO | HDGC iter 2 epoch 3/4 | total=0.007568 rec=0.005296 siglip=0.018852 cls=0.000387 contrastive=0.000000 selected=38973
+2026-07-06 18:06:04,212 | INFO | HDGC iter 2 epoch 4/4 | total=0.007047 rec=0.004942 siglip=0.018674 cls=0.000238 contrastive=0.000000 selected=38973
+2026-07-06 18:06:04,218 | INFO | Saved iteration 2 checkpoint.
+2026-07-06 18:07:12,307 | INFO | HDGC iteration 2 | discovered_k=10 noise_ratio=0.183 selected=0.719 cluster_sizes={0: 5822, 1: 6563, 2: 5292, 3: 4335, 4: 5179, 5: 4120, 6: 5414, 7: 5415, 8: 3831, 9: 3033}
+2026-07-06 18:07:12,320 | INFO | HDBSCAN stability iter 2 vs 1 | stable=42399 stable_core=20064 stable_core_fraction=0.334 comparable=42408 flip_rate=0.000 matched_clusters=10
+2026-07-06 18:07:12,731 | INFO | Starting HDGC outer iteration 3/5
+2026-07-06 18:07:12,732 | INFO | Adaptive contrastive decision iter 3: enabled=True | type=first_activation | activation_mode=adaptive has_activated=True | K=10 prev_K=10 | noise=0.183 prev_noise=0.283 noise_increase=-0.100 | selected_fraction=0.719 | stable_core_samples=20064 stable_core_fraction=0.334 | flip_rate=0.000 | passed=['warmup', 'stability_available', 'stable_core_samples', 'stable_core_fraction', 'flip_rate', 'noise_ratio', 'selected_fraction', 'noise_trend', 'k_not_increased', 'stable_core_pseudo_clusters'] | failed=[] | skip=
+2026-07-06 18:07:12,734 | INFO | HDGC iter 3 pre-train | discovered_k=10 noise_ratio=0.183 selected_pseudo_samples=43138 stable_core_samples=20064 stable_core_fraction=0.334 label_flip_rate=0.000 contrastive_enabled=True
+2026-07-06 18:07:12,734 | INFO | Contrastive decision iter 3 | activation_mode=adaptive enabled=True has_activated=True type=first_activation | K=10 prev_K=10 | noise=0.183 prev_noise=0.283 noise_increase=-0.100 | selected_fraction=0.719 stable_core_samples=20064 stable_core_fraction=0.334 flip_rate=0.000 | failed=[] | skip=
+2026-07-06 18:07:12,734 | INFO | Stable-core contrastive: enabled at iteration 3 | stable_core_samples=20064 | flip_rate=0.000
+2026-07-06 18:07:54,085 | INFO | HDGC iter 3 epoch 1/4 | total=0.101972 rec=0.008262 siglip=0.019894 cls=0.067341 contrastive=2.437956 selected=43138
+2026-07-06 18:08:41,813 | INFO | HDGC iter 3 epoch 2/4 | total=0.031718 rec=0.005815 siglip=0.018799 cls=0.000931 contrastive=2.309126 selected=43138
+2026-07-06 18:09:19,766 | INFO | HDGC iter 3 epoch 3/4 | total=0.030240 rec=0.005330 siglip=0.018669 cls=0.000415 contrastive=2.262805 selected=43138
+2026-07-06 18:09:56,973 | INFO | HDGC iter 3 epoch 4/4 | total=0.029605 rec=0.005052 siglip=0.018606 cls=0.000261 contrastive=2.243080 selected=43138
+2026-07-06 18:09:56,979 | INFO | Saved iteration 3 checkpoint.
+2026-07-06 18:11:00,055 | INFO | HDGC iteration 3 | discovered_k=10 noise_ratio=0.125 selected=0.616 cluster_sizes={0: 5035, 1: 4710, 2: 5701, 3: 5549, 4: 6426, 5: 5581, 6: 5294, 7: 4985, 8: 4384, 9: 4825}
+2026-07-06 18:11:00,069 | INFO | HDBSCAN stability iter 3 vs 2 | stable=47916 stable_core=15943 stable_core_fraction=0.266 comparable=47926 flip_rate=0.000 matched_clusters=10
+2026-07-06 18:11:00,483 | INFO | Starting HDGC outer iteration 4/5
+2026-07-06 18:11:00,483 | INFO | Adaptive contrastive decision iter 4: enabled=True | type=latched_safety | activation_mode=adaptive has_activated=True | K=10 prev_K=10 | noise=0.125 prev_noise=0.183 noise_increase=-0.058 | selected_fraction=0.616 | stable_core_samples=15943 stable_core_fraction=0.266 | flip_rate=0.000 | passed=['stable_core_samples', 'safety_stable_core_fraction', 'safety_label_flip_rate', 'safety_noise_ratio', 'safety_k_jump', 'stable_core_pseudo_clusters'] | failed=[] | skip=
+2026-07-06 18:11:00,485 | INFO | HDGC iter 4 pre-train | discovered_k=10 noise_ratio=0.125 selected_pseudo_samples=36986 stable_core_samples=15943 stable_core_fraction=0.266 label_flip_rate=0.000 contrastive_enabled=True
+2026-07-06 18:11:00,485 | INFO | Contrastive decision iter 4 | activation_mode=adaptive enabled=True has_activated=True type=latched_safety | K=10 prev_K=10 | noise=0.125 prev_noise=0.183 noise_increase=-0.058 | selected_fraction=0.616 stable_core_samples=15943 stable_core_fraction=0.266 flip_rate=0.000 | failed=[] | skip=
+2026-07-06 18:11:00,485 | INFO | Stable-core contrastive: enabled at iteration 4 | stable_core_samples=15943 | flip_rate=0.000
+2026-07-06 18:11:37,565 | INFO | HDGC iter 4 epoch 1/4 | total=0.073171 rec=0.007119 siglip=0.019618 cls=0.043691 contrastive=2.039968 selected=36986
+2026-07-06 18:12:14,222 | INFO | HDGC iter 4 epoch 2/4 | total=0.027315 rec=0.005247 siglip=0.018629 cls=0.000388 contrastive=1.981693 selected=36986
+2026-07-06 18:12:51,579 | INFO | HDGC iter 4 epoch 3/4 | total=0.026663 rec=0.004939 siglip=0.018552 cls=0.000233 contrastive=1.963562 selected=36986
+2026-07-06 18:13:28,265 | INFO | HDGC iter 4 epoch 4/4 | total=0.026274 rec=0.004760 siglip=0.018471 cls=0.000165 contrastive=1.950204 selected=36986
+2026-07-06 18:13:28,271 | INFO | Saved iteration 4 checkpoint.
+2026-07-06 18:14:31,366 | INFO | HDGC iteration 4 | discovered_k=11 noise_ratio=0.128 selected=0.595 cluster_sizes={0: 5210, 1: 5588, 2: 5710, 3: 5197, 4: 6459, 5: 4234, 6: 4602, 7: 4741, 8: 5380, 9: 4897, 10: 287}
+2026-07-06 18:14:31,380 | INFO | HDBSCAN stability iter 4 vs 3 | stable=50907 stable_core=14324 stable_core_fraction=0.239 comparable=51198 flip_rate=0.006 matched_clusters=10
+2026-07-06 18:14:31,787 | INFO | Starting HDGC outer iteration 5/5
+2026-07-06 18:14:31,788 | INFO | Adaptive contrastive decision iter 5: enabled=True | type=latched_safety | activation_mode=adaptive has_activated=True | K=11 prev_K=10 | noise=0.128 prev_noise=0.125 noise_increase=0.003 | selected_fraction=0.595 | stable_core_samples=14324 stable_core_fraction=0.239 | flip_rate=0.006 | passed=['stable_core_samples', 'safety_stable_core_fraction', 'safety_label_flip_rate', 'safety_noise_ratio', 'safety_k_jump', 'stable_core_pseudo_clusters'] | failed=[] | skip=
+2026-07-06 18:14:31,789 | INFO | HDGC iter 5 pre-train | discovered_k=11 noise_ratio=0.128 selected_pseudo_samples=35684 stable_core_samples=14324 stable_core_fraction=0.239 label_flip_rate=0.006 contrastive_enabled=True
+2026-07-06 18:14:31,789 | INFO | Contrastive decision iter 5 | activation_mode=adaptive enabled=True has_activated=True type=latched_safety | K=11 prev_K=10 | noise=0.128 prev_noise=0.125 noise_increase=0.003 | selected_fraction=0.595 stable_core_samples=14324 stable_core_fraction=0.239 flip_rate=0.006 | failed=[] | skip=
+2026-07-06 18:14:31,789 | INFO | Stable-core contrastive: enabled at iteration 5 | stable_core_samples=14324 | flip_rate=0.006
+2026-07-06 18:15:08,776 | INFO | HDGC iter 5 epoch 1/4 | total=0.091575 rec=0.007753 siglip=0.019880 cls=0.062595 contrastive=1.923923 selected=35684
+2026-07-06 18:15:45,171 | INFO | HDGC iter 5 epoch 2/4 | total=0.026394 rec=0.005383 siglip=0.018682 cls=0.000551 contrastive=1.859081 selected=35684
+2026-07-06 18:16:22,126 | INFO | HDGC iter 5 epoch 3/4 | total=0.025457 rec=0.004955 siglip=0.018539 cls=0.000304 contrastive=1.834375 selected=35684
+2026-07-06 18:16:58,582 | INFO | HDGC iter 5 epoch 4/4 | total=0.025085 rec=0.004758 siglip=0.018447 cls=0.000204 contrastive=1.827823 selected=35684
+2026-07-06 18:16:58,588 | INFO | Saved iteration 5 checkpoint.
+2026-07-06 18:17:59,129 | INFO | HDGC iteration 5 | discovered_k=11 noise_ratio=0.142 selected=0.586 cluster_sizes={0: 5683, 1: 4822, 2: 5175, 3: 4277, 4: 5029, 5: 6377, 6: 5035, 7: 404, 8: 5419, 9: 4052, 10: 5180}
+2026-07-06 18:17:59,143 | INFO | HDBSCAN stability iter 5 vs 4 | stable=50640 stable_core=14207 stable_core_fraction=0.237 comparable=50662 flip_rate=0.000 matched_clusters=11
+2026-07-06 18:17:59,800 | INFO | Run complete. Outputs saved under: outputs/hdgc_mnist_real_v9_siglip2_teache

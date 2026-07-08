@@ -1,0 +1,4 @@
+epoch,stage,outer_iteration,total_loss,reconstruction_loss,pseudo_cls_loss,contrastive_loss,selected_pseudo_samples,discovered_k,noise_ratio
+1,pretrain,0,0.1538834935426712,0.1538834935426712,0.0,0.0,0,,
+2,pretrain,0,0.0917870078086853,0.0917870078086853,0.0,0.0,0,,
+1,pseudo_finetune,1,0.19236022639274597,0.0716718895316124,0.12068833841894812,0.0,462,2,0.3126

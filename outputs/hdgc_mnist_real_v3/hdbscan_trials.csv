@@ -1,0 +1,5 @@
+method,iteration,min_cluster_size,min_samples,metric,cluster_selection_method,score_name,score,discovered_k,noise_ratio,selected_fraction,status
+hdgc,0,200,3,euclidean,eom,dbcv,-0.03173395753675461,10,0.5653666666666667,0.4322,chosen
+hdgc,1,200,3,euclidean,eom,dbcv,-0.05648144111945744,10,0.31278333333333336,0.6145666666666667,chosen
+hdgc,2,200,3,euclidean,eom,dbcv,-0.014391392252520705,10,0.27266666666666667,0.6407,chosen
+hdgc,3,200,3,euclidean,eom,dbcv,-0.05830754797495178,10,0.24985,0.6252166666666666,chosen

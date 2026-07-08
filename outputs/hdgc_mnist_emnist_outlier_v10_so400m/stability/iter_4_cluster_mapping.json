@@ -1,0 +1,100 @@
+{
+  "iteration": 4,
+  "previous_iteration": 3,
+  "mapping": {
+    "0": 1,
+    "1": 7,
+    "2": 2,
+    "3": 4,
+    "5": 0,
+    "6": 16,
+    "7": 3,
+    "8": 12,
+    "9": 13,
+    "10": 9,
+    "11": 5,
+    "12": 8,
+    "13": 10,
+    "14": 17,
+    "15": 15,
+    "16": 6,
+    "17": 11,
+    "18": 14
+  },
+  "matched_cluster_pairs": [
+    {
+      "previous_cluster": 0,
+      "current_cluster": 1
+    },
+    {
+      "previous_cluster": 1,
+      "current_cluster": 7
+    },
+    {
+      "previous_cluster": 2,
+      "current_cluster": 2
+    },
+    {
+      "previous_cluster": 3,
+      "current_cluster": 4
+    },
+    {
+      "previous_cluster": 5,
+      "current_cluster": 0
+    },
+    {
+      "previous_cluster": 6,
+      "current_cluster": 16
+    },
+    {
+      "previous_cluster": 7,
+      "current_cluster": 3
+    },
+    {
+      "previous_cluster": 8,
+      "current_cluster": 12
+    },
+    {
+      "previous_cluster": 9,
+      "current_cluster": 13
+    },
+    {
+      "previous_cluster": 10,
+      "current_cluster": 9
+    },
+    {
+      "previous_cluster": 11,
+      "current_cluster": 5
+    },
+    {
+      "previous_cluster": 12,
+      "current_cluster": 8
+    },
+    {
+      "previous_cluster": 13,
+      "current_cluster": 10
+    },
+    {
+      "previous_cluster": 14,
+      "current_cluster": 17
+    },
+    {
+      "previous_cluster": 15,
+      "current_cluster": 15
+    },
+    {
+      "previous_cluster": 16,
+      "current_cluster": 6
+    },
+    {
+      "previous_cluster": 17,
+      "current_cluster": 11
+    },
+    {
+      "previous_cluster": 18,
+      "current_cluster": 14
+    }
+  ],
+  "matched_cluster_count": 18,
+  "total_overlap": 39975
+}

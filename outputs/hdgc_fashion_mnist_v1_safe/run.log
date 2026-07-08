@@ -1,0 +1,25 @@
+2026-07-08 13:28:30,207 | INFO | Starting run: hdgc_fashion_mnist_v1_safe
+2026-07-08 13:28:30,208 | INFO | Using device: cpu
+2026-07-08 13:28:30,243 | INFO | Dataset: fashion_mnist | samples=60000 | debug=False
+2026-07-08 13:28:30,243 | INFO | SigLIP teacher disabled.
+2026-07-08 13:29:03,547 | INFO | Pretrain epoch 1/20 | total=0.022674 recon_loss=0.022674 siglip_loss=0.000000
+2026-07-08 13:29:37,237 | INFO | Pretrain epoch 2/20 | total=0.010400 recon_loss=0.010400 siglip_loss=0.000000
+2026-07-08 13:30:09,362 | INFO | Pretrain epoch 3/20 | total=0.009142 recon_loss=0.009142 siglip_loss=0.000000
+2026-07-08 13:30:41,286 | INFO | Pretrain epoch 4/20 | total=0.008608 recon_loss=0.008608 siglip_loss=0.000000
+2026-07-08 13:31:13,186 | INFO | Pretrain epoch 5/20 | total=0.008266 recon_loss=0.008266 siglip_loss=0.000000
+2026-07-08 13:31:45,425 | INFO | Pretrain epoch 6/20 | total=0.008029 recon_loss=0.008029 siglip_loss=0.000000
+2026-07-08 13:32:18,326 | INFO | Pretrain epoch 7/20 | total=0.007885 recon_loss=0.007885 siglip_loss=0.000000
+2026-07-08 13:32:50,150 | INFO | Pretrain epoch 8/20 | total=0.007784 recon_loss=0.007784 siglip_loss=0.000000
+2026-07-08 13:33:22,014 | INFO | Pretrain epoch 9/20 | total=0.007686 recon_loss=0.007686 siglip_loss=0.000000
+2026-07-08 13:33:53,761 | INFO | Pretrain epoch 10/20 | total=0.007619 recon_loss=0.007619 siglip_loss=0.000000
+2026-07-08 13:34:26,260 | INFO | Pretrain epoch 11/20 | total=0.007547 recon_loss=0.007547 siglip_loss=0.000000
+2026-07-08 13:34:59,207 | INFO | Pretrain epoch 12/20 | total=0.007480 recon_loss=0.007480 siglip_loss=0.000000
+2026-07-08 13:35:33,788 | INFO | Pretrain epoch 13/20 | total=0.007457 recon_loss=0.007457 siglip_loss=0.000000
+2026-07-08 13:36:10,037 | INFO | Pretrain epoch 14/20 | total=0.007440 recon_loss=0.007440 siglip_loss=0.000000
+2026-07-08 13:36:42,744 | INFO | Pretrain epoch 15/20 | total=0.007401 recon_loss=0.007401 siglip_loss=0.000000
+2026-07-08 13:37:15,359 | INFO | Pretrain epoch 16/20 | total=0.007352 recon_loss=0.007352 siglip_loss=0.000000
+2026-07-08 13:37:46,998 | INFO | Pretrain epoch 17/20 | total=0.007316 recon_loss=0.007316 siglip_loss=0.000000
+2026-07-08 13:38:18,489 | INFO | Pretrain epoch 18/20 | total=0.007292 recon_loss=0.007292 siglip_loss=0.000000
+2026-07-08 13:38:49,956 | INFO | Pretrain epoch 19/20 | total=0.007283 recon_loss=0.007283 siglip_loss=0.000000
+2026-07-08 13:39:21,496 | INFO | Pretrain epoch 20/20 | total=0.007240 recon_loss=0.007240 siglip_loss=0.000000
+2026-07-08 13:39:21,503 | INFO | Saved pretrained autoencoder checkpoint.

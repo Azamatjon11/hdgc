@@ -1,0 +1,24 @@
+2026-07-03 14:20:13,240 | INFO | Starting run: hdgc_fashion_mnist_v1_adaptive_transfer_safe
+2026-07-03 14:20:13,242 | INFO | Using device: cpu
+2026-07-03 14:20:13,277 | INFO | Dataset: fashion_mnist | samples=60000 | debug=False
+2026-07-03 14:20:45,385 | INFO | Pretrain epoch 1/20 | recon_loss=0.022674
+2026-07-03 14:21:17,140 | INFO | Pretrain epoch 2/20 | recon_loss=0.010400
+2026-07-03 14:21:48,924 | INFO | Pretrain epoch 3/20 | recon_loss=0.009142
+2026-07-03 14:22:20,763 | INFO | Pretrain epoch 4/20 | recon_loss=0.008608
+2026-07-03 14:22:52,618 | INFO | Pretrain epoch 5/20 | recon_loss=0.008266
+2026-07-03 14:23:24,378 | INFO | Pretrain epoch 6/20 | recon_loss=0.008029
+2026-07-03 14:23:56,165 | INFO | Pretrain epoch 7/20 | recon_loss=0.007885
+2026-07-03 14:24:27,937 | INFO | Pretrain epoch 8/20 | recon_loss=0.007784
+2026-07-03 14:24:59,714 | INFO | Pretrain epoch 9/20 | recon_loss=0.007686
+2026-07-03 14:25:31,496 | INFO | Pretrain epoch 10/20 | recon_loss=0.007619
+2026-07-03 14:26:03,326 | INFO | Pretrain epoch 11/20 | recon_loss=0.007547
+2026-07-03 14:26:35,108 | INFO | Pretrain epoch 12/20 | recon_loss=0.007480
+2026-07-03 14:27:06,959 | INFO | Pretrain epoch 13/20 | recon_loss=0.007457
+2026-07-03 14:27:38,767 | INFO | Pretrain epoch 14/20 | recon_loss=0.007440
+2026-07-03 14:28:10,585 | INFO | Pretrain epoch 15/20 | recon_loss=0.007401
+2026-07-03 14:28:42,546 | INFO | Pretrain epoch 16/20 | recon_loss=0.007352
+2026-07-03 14:29:14,282 | INFO | Pretrain epoch 17/20 | recon_loss=0.007316
+2026-07-03 14:29:46,047 | INFO | Pretrain epoch 18/20 | recon_loss=0.007292
+2026-07-03 14:30:17,861 | INFO | Pretrain epoch 19/20 | recon_loss=0.007283
+2026-07-03 14:30:49,674 | INFO | Pretrain epoch 20/20 | recon_loss=0.007240
+2026-07-03 14:30:49,681 | INFO | Saved pretrained autoencoder checkpoint.

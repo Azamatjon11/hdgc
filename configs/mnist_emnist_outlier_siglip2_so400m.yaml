@@ -1,0 +1,102 @@
+dataset:
+  name: "mnist_emnist_outlier"
+  data_dir: "./data"
+  batch_size: 256
+  num_workers: 4
+  debug_subset_size: 5000
+
+  inlier_dataset: "mnist"
+  outlier_dataset: "emnist_letters"
+  outlier_fraction: 0.20
+  total_samples: 60000
+  seed: 42
+  stratified_inliers: true
+
+model:
+  latent_dim: 32
+
+training:
+  seed: 42
+  pretrain_epochs: 20
+  pseudo_epochs: 4
+  outer_iterations: 5
+  lr: 0.001
+  weight_decay: 0.00001
+
+teacher:
+  enabled: true
+  name: "siglip2"
+  model_id: "google/siglip2-so400m-patch14-384"
+  freeze: true
+  device: "auto"
+  batch_size: 8
+  cache_features: true
+  cache_dir: "./data/teacher_cache"
+  force_recompute: false
+  feature_dtype: "float32"
+  normalize_features: true
+  input_size: 384
+  grayscale_to_rgb: true
+  torch_dtype: "auto"
+  low_memory: true
+
+siglip_distillation:
+  enabled: true
+  lambda_siglip: 0.1
+  loss_type: "cosine"
+  start_stage: "pretrain"
+  use_in_hdgc_finetune: true
+  projection_hidden_dim: 256
+  projection_dropout: 0.0
+
+loss:
+  lambda_rec: 1.0
+  lambda_cls: 1.0
+  lambda_contrastive: 0.01
+  contrastive_temperature: 0.2
+  contrastive_mode: "stable_core"
+
+  contrastive_activation_mode: "adaptive"
+  adaptive_min_warmup_iterations: 2
+  adaptive_min_stable_core_fraction: 0.20
+  adaptive_max_label_flip_rate: 0.01
+  adaptive_max_noise_ratio: 0.45
+  adaptive_max_noise_increase: 0.02
+  adaptive_min_selected_fraction: 0.40
+  adaptive_require_k_not_increased_before_activation: true
+  adaptive_latch_once_enabled: true
+
+  contrastive_confidence_threshold: 0.75
+  require_previous_confidence: true
+  min_contrastive_samples: 512
+  max_contrastive_samples_per_batch: null
+
+  adaptive_stop_on_safety_failure: true
+  adaptive_safety_min_stable_core_fraction: 0.15
+  adaptive_safety_max_label_flip_rate: 0.05
+  adaptive_safety_max_noise_ratio: 0.60
+  adaptive_safety_max_k_jump: 1
+
+hdbscan:
+  min_cluster_size: 150
+  min_samples: 3
+  metric: "euclidean"
+  cluster_selection_method: "eom"
+  confidence_threshold: 0.55
+  min_selected_fraction: 0.05
+  grid_search: false
+  core_dist_n_jobs: 1
+  approx_min_span_tree: true
+  gen_min_span_tree: false
+  prediction_data: false
+  leaf_size: 40
+  algorithm: "best"
+
+evaluation:
+  true_k_for_baselines: 10
+  visualize: false
+  reducer: "umap"
+  run_siglip_baselines: false
+
+  outlier_evaluation: true
+  outlier_label_value: -1

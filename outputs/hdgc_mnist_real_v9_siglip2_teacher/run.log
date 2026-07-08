@@ -1,0 +1,4 @@
+2026-07-06 17:04:49,643 | INFO | Starting run: hdgc_mnist_real_v9_siglip2_teacher
+2026-07-06 17:04:49,645 | INFO | Using device: cpu
+2026-07-06 17:04:49,676 | INFO | Dataset: mnist | samples=60000 | debug=False
+2026-07-06 17:04:49,677 | INFO | SigLIP teacher enabled | model_id=google/siglip2-base-patch16-224 | cache_dir=./data/teacher_cache

@@ -1,0 +1,14 @@
+2026-07-02 11:01:56,861 | INFO | Starting run: hdgc_mnist_debug
+2026-07-02 11:01:56,862 | INFO | Using device: cpu
+2026-07-02 11:02:06,732 | INFO | Dataset: mnist | samples=5000 | debug=True
+2026-07-02 11:02:14,628 | INFO | Pretrain epoch 1/2 | recon_loss=0.153883
+2026-07-02 11:02:20,723 | INFO | Pretrain epoch 2/2 | recon_loss=0.091787
+2026-07-02 11:02:20,728 | INFO | Saved pretrained autoencoder checkpoint.
+2026-07-02 11:02:28,619 | INFO | HDGC iteration 0 | discovered_k=2 noise_ratio=0.313 selected=0.092 cluster_sizes={0: 256, 1: 3181}
+2026-07-02 11:02:56,264 | INFO | Finished baseline: Raw pixels + KMeans
+2026-07-02 11:02:56,700 | INFO | Finished baseline: AE embeddings + KMeans
+2026-07-02 11:02:57,019 | INFO | Finished baseline: AE embeddings + HDBSCAN
+2026-07-02 11:02:57,019 | INFO | Starting HDGC outer iteration 1/1
+2026-07-02 11:02:57,019 | WARNING | Skipping pseudo-label fine-tuning at iteration 1: selected 9.24% < 10.00%.
+2026-07-02 11:03:03,001 | INFO | HDGC iteration 1 | discovered_k=2 noise_ratio=0.313 selected=0.092 cluster_sizes={0: 256, 1: 3181}
+2026-07-02 11:03:07,499 | INFO | Run complete. Outputs saved under: outputs/hdgc_mnist_debug

@@ -1,0 +1,50 @@
+{
+  "iteration": 2,
+  "activation_mode": "adaptive",
+  "contrastive_enabled": false,
+  "contrastive_has_activated": false,
+  "decision_type": "first_activation",
+  "current_discovered_k": 10,
+  "previous_discovered_k": 9,
+  "current_noise_ratio": 0.2831166666666667,
+  "previous_noise_ratio": 0.42783333333333334,
+  "noise_increase": -0.14471666666666666,
+  "selected_fraction": 0.64955,
+  "stable_core_samples": 18982,
+  "stable_core_fraction": 0.3163666666666667,
+  "label_flip_rate": 0.040847903450410006,
+  "passed_conditions": [
+    "stability_available",
+    "stable_core_samples",
+    "stable_core_fraction",
+    "noise_ratio",
+    "selected_fraction",
+    "noise_trend",
+    "stable_core_pseudo_clusters"
+  ],
+  "failed_conditions": [
+    "warmup_not_complete",
+    "label_flip_rate_high",
+    "k_increased_before_activation"
+  ],
+  "skip_reason": "warmup_not_complete, label_flip_rate_high, k_increased_before_activation",
+  "thresholds_used": {
+    "contrastive_activation_mode": "adaptive",
+    "contrastive_start_iteration": 1,
+    "contrastive_confidence_threshold": 0.75,
+    "min_contrastive_samples": 512,
+    "adaptive_min_warmup_iterations": 2,
+    "adaptive_min_stable_core_fraction": 0.2,
+    "adaptive_max_label_flip_rate": 0.01,
+    "adaptive_max_noise_ratio": 0.35,
+    "adaptive_max_noise_increase": 0.01,
+    "adaptive_min_selected_fraction": 0.5,
+    "adaptive_require_k_not_increased_before_activation": true,
+    "adaptive_latch_once_enabled": true,
+    "adaptive_stop_on_safety_failure": true,
+    "adaptive_safety_min_stable_core_fraction": 0.15,
+    "adaptive_safety_max_label_flip_rate": 0.05,
+    "adaptive_safety_max_noise_ratio": 0.45,
+    "adaptive_safety_max_k_jump": 1
+  }
+}

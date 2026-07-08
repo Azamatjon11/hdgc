@@ -1,0 +1,110 @@
+{
+  "iteration": 5,
+  "previous_iteration": 4,
+  "comparable_samples": 40277,
+  "stable_samples": 40259,
+  "stable_core_samples": 15518,
+  "stable_fraction": 0.6709833333333334,
+  "stable_core_fraction": 0.2586333333333333,
+  "stable_fraction_current_non_noise": 0.9621212121212122,
+  "stable_core_fraction_current_non_noise": 0.37085364687888345,
+  "label_flip_rate": 0.0004469051816172742,
+  "matched_cluster_count": 18,
+  "total_overlap": 40259,
+  "mapping": {
+    "0": 1,
+    "1": 2,
+    "2": 4,
+    "3": 5,
+    "4": 0,
+    "5": 6,
+    "6": 7,
+    "7": 8,
+    "8": 13,
+    "9": 12,
+    "10": 10,
+    "11": 9,
+    "12": 14,
+    "13": 11,
+    "14": 18,
+    "15": 16,
+    "16": 15,
+    "17": 17
+  },
+  "matched_cluster_pairs": [
+    {
+      "previous_cluster": 0,
+      "current_cluster": 1
+    },
+    {
+      "previous_cluster": 1,
+      "current_cluster": 2
+    },
+    {
+      "previous_cluster": 2,
+      "current_cluster": 4
+    },
+    {
+      "previous_cluster": 3,
+      "current_cluster": 5
+    },
+    {
+      "previous_cluster": 4,
+      "current_cluster": 0
+    },
+    {
+      "previous_cluster": 5,
+      "current_cluster": 6
+    },
+    {
+      "previous_cluster": 6,
+      "current_cluster": 7
+    },
+    {
+      "previous_cluster": 7,
+      "current_cluster": 8
+    },
+    {
+      "previous_cluster": 8,
+      "current_cluster": 13
+    },
+    {
+      "previous_cluster": 9,
+      "current_cluster": 12
+    },
+    {
+      "previous_cluster": 10,
+      "current_cluster": 10
+    },
+    {
+      "previous_cluster": 11,
+      "current_cluster": 9
+    },
+    {
+      "previous_cluster": 12,
+      "current_cluster": 14
+    },
+    {
+      "previous_cluster": 13,
+      "current_cluster": 11
+    },
+    {
+      "previous_cluster": 14,
+      "current_cluster": 18
+    },
+    {
+      "previous_cluster": 15,
+      "current_cluster": 16
+    },
+    {
+      "previous_cluster": 16,
+      "current_cluster": 15
+    },
+    {
+      "previous_cluster": 17,
+      "current_cluster": 17
+    }
+  ],
+  "contrastive_enabled": false,
+  "contrastive_skip_reason": ""
+}

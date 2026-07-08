@@ -1,0 +1,70 @@
+{
+  "iteration": 1,
+  "previous_iteration": 0,
+  "comparable_samples": 24889,
+  "stable_samples": 24866,
+  "stable_core_samples": 14482,
+  "stable_fraction": 0.4144333333333333,
+  "stable_core_fraction": 0.24136666666666667,
+  "stable_fraction_current_non_noise": 0.6343367346938775,
+  "stable_core_fraction_current_non_noise": 0.3694387755102041,
+  "label_flip_rate": 0.0009241030173972042,
+  "matched_cluster_count": 10,
+  "total_overlap": 24866,
+  "mapping": {
+    "0": 1,
+    "1": 7,
+    "2": 5,
+    "3": 3,
+    "4": 0,
+    "5": 4,
+    "6": 2,
+    "7": 9,
+    "8": 8,
+    "9": 6
+  },
+  "matched_cluster_pairs": [
+    {
+      "previous_cluster": 0,
+      "current_cluster": 1
+    },
+    {
+      "previous_cluster": 1,
+      "current_cluster": 7
+    },
+    {
+      "previous_cluster": 2,
+      "current_cluster": 5
+    },
+    {
+      "previous_cluster": 3,
+      "current_cluster": 3
+    },
+    {
+      "previous_cluster": 4,
+      "current_cluster": 0
+    },
+    {
+      "previous_cluster": 5,
+      "current_cluster": 4
+    },
+    {
+      "previous_cluster": 6,
+      "current_cluster": 2
+    },
+    {
+      "previous_cluster": 7,
+      "current_cluster": 9
+    },
+    {
+      "previous_cluster": 8,
+      "current_cluster": 8
+    },
+    {
+      "previous_cluster": 9,
+      "current_cluster": 6
+    }
+  ],
+  "contrastive_enabled": false,
+  "contrastive_skip_reason": "warmup_not_complete"
+}
